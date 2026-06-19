@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Bússola",
+  "description": "Copiloto financeiro educacional para análise de perfil e investimentos integrados com IA no mercado brasileiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

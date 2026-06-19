@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #F8FAFC;
+  color: #0F172A;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom compact scrollbar for High Density theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* --- Acessibilidade --- */
+html.a11y-dark-mode {
+  filter: invert(1) hue-rotate(180deg);
+  background-color: #111;
+}
+html.a11y-dark-mode img,
+html.a11y-dark-mode svg {
+  filter: invert(1) hue-rotate(180deg);
+}
+html.a11y-high-contrast {
+  filter: contrast(140%) saturate(120%);
+}
+html.a11y-large-font {
+  font-size: 18px !important;
+}
+html.reduce-motion * {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
